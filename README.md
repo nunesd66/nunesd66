@@ -2,23 +2,24 @@
 
 **Engenheiro de Software Back-end | Java e Spring Boot**
 
-Desenvolvo APIs e microsserviços com Java e Spring Boot. Tenho experiência com integrações assíncronas, persistência de dados e testes automatizados. Também crio sites para profissionais e pequenos negócios em Coromandel (MG) e online.
+Desenvolvo APIs e microsserviços com Java e Spring Boot, com experiência em integrações assíncronas, persistência de dados e testes automatizados. Também crio sites para profissionais e pequenos negócios em Coromandel (MG) e online.
 
-## Experiência técnica
+## Projeto técnico em desenvolvimento
 
-- **Back-end** · Java, Spring Boot, JPA/Hibernate e arquitetura hexagonal.
-- **Mensageria e dados** · Kafka, Azure Service Bus, MongoDB, MySQL e Oracle.
-- **Testes e entrega** · JUnit 5, Mockito, GitHub Actions e Jenkins.
-- **Front-end** · HTML, CSS, JavaScript, TypeScript e Angular.
+- **Forge** — laboratório de transferências entre contas em Java e Spring Boot, com foco em transações, concorrência e testes. O repositório está privado enquanto o projeto está em desenvolvimento.
 
-## Projetos
+## Experiência profissional
 
-| Projeto | O que desenvolvi |
-| --- | --- |
-| [Bruna Eduarda Beauty](https://brunaeduardabeauty.com.br/) | Site para um estúdio de sobrancelhas e micropigmentação, com portfólio de procedimentos e agendamento pelo WhatsApp. |
-| [Barbearia Brothers](https://barbeariabrotherscodel.com.br/) | Cartão digital com serviços, localização e encaminhamento para agendamento pelo Tua Agenda. |
-| **Forge** | Projeto de estudos em Java e Spring Boot sobre transferências entre contas, com foco em transações e concorrência. |
+- **Setor financeiro · desenvolvimento back-end** — desenvolvimento de APIs e microsserviços com Java e Spring Boot, além de integrações assíncronas com Kafka e Azure Service Bus.
+- **Agronegócio · desenvolvimento de software** — desenvolvimento de microsserviços e implementação de regras de negócio para sistemas do setor.
+
+## Sites publicados
+
+| Projeto | Entrega | Tecnologias |
+| --- | --- | --- |
+| [Bruna Eduarda Beauty](https://brunaeduardabeauty.com.br/) | Site institucional para estúdio de beleza, com apresentação de procedimentos, avaliações e agendamento pelo WhatsApp. | HTML, SCSS, JavaScript |
+| [Barbearia Brothers](https://barbeariabrotherscodel.com.br/) | Site de apresentação da barbearia, com serviços, localização e encaminhamento para agendamento. | HTML, SCSS, JavaScript |
 
 ## Contato
 
-Você pode me chamar pelo [LinkedIn](https://www.linkedin.com/in/nunesd66) ou por [e-mail](mailto:nunes_daniel@outlook.com.br). Respondo assim que estiver disponível.
+Estou aberto a oportunidades em desenvolvimento back-end e a projetos de sites. Você pode falar comigo pelo [LinkedIn](https://www.linkedin.com/in/nunesd66) ou por [e-mail](mailto:nunes_daniel@outlook.com.br). Respondo assim que possível.
