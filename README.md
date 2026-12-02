@@ -4,8 +4,6 @@
 
 Desenvolvo APIs e microsserviços com Java e Spring Boot. Tenho experiência com integrações assíncronas, persistência de dados e testes automatizados. Também crio sites para profissionais e pequenos negócios em Coromandel (MG) e online.
 
-[LinkedIn](https://www.linkedin.com/in/nunesd66) · [E-mail](mailto:nunes_daniel@outlook.com.br)
-
 ## Experiência técnica
 
 - **Back-end** · Java, Spring Boot, JPA/Hibernate e arquitetura hexagonal.
@@ -23,4 +21,4 @@ Desenvolvo APIs e microsserviços com Java e Spring Boot. Tenho experiência com
 
 ## Contato
 
-Aberto a conversar sobre oportunidades em desenvolvimento back-end e novos projetos de sites. Envie uma mensagem pelo LinkedIn ou por e-mail para combinarmos um horário.
+Você pode me chamar pelo [LinkedIn](https://www.linkedin.com/in/nunesd66) ou por [e-mail](mailto:nunes_daniel@outlook.com.br). Respondo assim que estiver disponível.
