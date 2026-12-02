@@ -1,1 +1,26 @@
-IyBEYW5pZWwgTnVuZXMKCioqRW5nZW5oZWlybyBkZSBTb2Z0d2FyZSBCYWNrLWVuZCB8IEphdmEgZSBTcHJpbmcgQm9vdCoqCgpEZXNlbnZvbHZvIEFQSXMgZSBtaWNyb3NzZXJ2acOnb3MgY29tIEphdmEgZSBTcHJpbmcgQm9vdC4gVGVuaG8gZXhwZXJpw6puY2lhIGNvbSBpbnRlZ3Jhw6fDtWVzIGFzc8OtbmNyb25hcywgcGVyc2lzdMOqbmNpYSBkZSBkYWRvcyBlIHRlc3RlcyBhdXRvbWF0aXphZG9zLiBUYW1iw6ltIGNyaW8gc2l0ZXMgcGFyYSBwcm9maXNzaW9uYWlzIGUgcGVxdWVub3MgbmVnw7NjaW9zIGVtIENvcm9tYW5kZWwgKE1HKSBlIG9ubGluZS4KCltMaW5rZWRJbl0oaHR0cHM6Ly93d3cubGlua2VkaW4uY29tL2luL251bmVzZDY2KSDCtyBbRS1tYWlsXShtYWlsdG86bnVuZXNfZGFuaWVsQG91dGxvb2suY29tLmJyKQoKIyMgRXhwZXJpw6puY2lhIHTDqWNuaWNhCgotICoqQmFjay1lbmQqKiDCtyBKYXZhLCBTcHJpbmcgQm9vdCwgSlBBL0hpYmVybmF0ZSBlIGFycXVpdGV0dXJhIGhleGFnb25hbC4KLSAqKk1lbnNhZ2VyaWEgZSBkYWRvcyoqIMK3IEthZmthLCBBenVyZSBTZXJ2aWNlIEJ1cywgTW9uZ29EQiwgTXlTUUwgZSBPcmFjbGUuCi0gKipUZXN0ZXMgZSBlbnRyZWdhKiogwrcgSlVuaXQgNSwgTW9ja2l0bywgR2l0SHViIEFjdGlvbnMgZSBKZW5raW5zLgotICoqRnJvbnQtZW5kKiogwrcgSFRNTCwgQ1NTLCBKYXZhU2NyaXB0LCBUeXBlU2NyaXB0IGUgQW5ndWxhci4KCiMjIFByb2pldG9zCgp8IFByb2pldG8gfCBPIHF1ZSBkZXNlbnZvbHZpIHwKfCAtLS0gfCAtLS0gfAp8IFtCcnVuYSBFZHVhcmRhIEJlYXV0eV0oaHR0cHM6Ly9icnVuYWVkdWFyZGFiZWF1dHkuY29tLmJyLykgfCBTaXRlIHBhcmEgdW0gZXN0w7pkaW8gZGUgc29icmFuY2VsaGFzIGUgbWljcm9waWdtZW50YcOnw6NvLCBjb20gcG9ydGbDs2xpbyBkZSBwcm9jZWRpbWVudG9zIGUgYWdlbmRhbWVudG8gcGVsbyBXaGF0c0FwcC4gfAp8IFtCYXJiZWFyaWEgQnJvdGhlcnNdKGh0dHBzOi8vYmFyYmVhcmlhYnJvdGhlcnNjb2RlbC5jb20uYnIvKSB8IENhcnTDo28gZGlnaXRhbCBjb20gc2VydmnDp29zLCBsb2NhbGl6YcOnw6NvIGUgZW5jYW1pbmhhbWVudG8gcGFyYSBhZ2VuZGFtZW50byBwZWxvIFR1YSBBZ2VuZGEuIHwKfCAqKkZvcmdlKiogfCBQcm9qZXRvIGRlIGVzdHVkb3MgZW0gSmF2YSBlIFNwcmluZyBCb290IHNvYnJlIHRyYW5zZmVyw6puY2lhcyBlbnRyZSBjb250YXMsIGNvbSBmb2NvIGVtIHRyYW5zYcOnw7VlcyBlIGNvbmNvcnLDqm5jaWEuIHwKCiMjIENvbnRhdG8KCkFiZXJ0byBhIGNvbnZlcnNhciBzb2JyZSBvcG9ydHVuaWRhZGVzIGVtIGRlc2Vudm9sdmltZW50byBiYWNrLWVuZCBlIG5vdm9zIHByb2pldG9zIGRlIHNpdGVzLiBFbnZpZSB1bWEgbWVuc2FnZW0gcGVsbyBMaW5rZWRJbiBvdSBwb3IgZS1tYWlsIHBhcmEgY29tYmluYXJtb3MgdW0gaG9yw6FyaW8uCg==
+# Daniel Nunes
+
+**Engenheiro de Software Back-end | Java e Spring Boot**
+
+Desenvolvo APIs e microsserviços com Java e Spring Boot. Tenho experiência com integrações assíncronas, persistência de dados e testes automatizados. Também crio sites para profissionais e pequenos negócios em Coromandel (MG) e online.
+
+[LinkedIn](https://www.linkedin.com/in/nunesd66) · [E-mail](mailto:nunes_daniel@outlook.com.br)
+
+## Experiência técnica
+
+- **Back-end** · Java, Spring Boot, JPA/Hibernate e arquitetura hexagonal.
+- **Mensageria e dados** · Kafka, Azure Service Bus, MongoDB, MySQL e Oracle.
+- **Testes e entrega** · JUnit 5, Mockito, GitHub Actions e Jenkins.
+- **Front-end** · HTML, CSS, JavaScript, TypeScript e Angular.
+
+## Projetos
+
+| Projeto | O que desenvolvi |
+| --- | --- |
+| [Bruna Eduarda Beauty](https://brunaeduardabeauty.com.br/) | Site para um estúdio de sobrancelhas e micropigmentação, com portfólio de procedimentos e agendamento pelo WhatsApp. |
+| [Barbearia Brothers](https://barbeariabrotherscodel.com.br/) | Cartão digital com serviços, localização e encaminhamento para agendamento pelo Tua Agenda. |
+| **Forge** | Projeto de estudos em Java e Spring Boot sobre transferências entre contas, com foco em transações e concorrência. |
+
+## Contato
+
+Aberto a conversar sobre oportunidades em desenvolvimento back-end e novos projetos de sites. Envie uma mensagem pelo LinkedIn ou por e-mail para combinarmos um horário.
