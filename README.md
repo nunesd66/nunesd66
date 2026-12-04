@@ -1,3 +1,5 @@
+<img src="assets/marca-dn.png" alt="" width="80" height="80">
+
 # Daniel Nunes
 
 **Engenheiro de Software Back-end | Java e Spring Boot**
