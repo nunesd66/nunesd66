@@ -1,25 +1,26 @@
+<img align="right" src="assets/marca-dn.png" alt="" width="64" height="64">
+
 # Daniel Nunes
 
-**Engenheiro de Software Back-end | Java e Spring Boot**
+**Engenheiro de software back-end · Java e Spring Boot**
 
-Desenvolvo APIs e microsserviços com Java e Spring Boot, com experiência em integrações assíncronas, persistência de dados e testes automatizados. Também crio sites para profissionais e pequenos negócios em Coromandel (MG) e online.
+Desenvolvo APIs e microsserviços para o setor financeiro, onde trabalho com integrações assíncronas usando Kafka e Azure Service Bus. Antes, trabalhei com sistemas para o agronegócio, traduzindo regras de negócio em serviços Java.
 
-## Projeto técnico em desenvolvimento
+[LinkedIn](https://www.linkedin.com/in/nunesd66) · [E-mail](mailto:nunes_daniel@outlook.com.br) · [Meus links](https://nunesd66.github.io/linktree/)
 
-- **Forge** — laboratório de transferências entre contas em Java e Spring Boot, com foco em transações, concorrência e testes. O repositório está privado enquanto o projeto está em desenvolvimento.
+## Forge · laboratório de transferências
 
-## Experiência profissional
+> O que acontece quando duas transferências chegam ao mesmo tempo e o saldo só cobre uma delas?
 
-- **Setor financeiro · desenvolvimento back-end** — desenvolvimento de APIs e microsserviços com Java e Spring Boot, além de integrações assíncronas com Kafka e Azure Service Bus.
-- **Agronegócio · desenvolvimento de software** — desenvolvimento de microsserviços e implementação de regras de negócio para sistemas do setor.
+Essa é uma das perguntas que investigo no Forge, meu projeto de estudo em Java e Spring Boot. Em um teste de integração, duas requisições disputam o saldo da mesma conta. O teste confere se apenas uma transferência é registrada e se a soma dos saldos é preservada.
 
-## Sites publicados
+Em outro cenário, simulo uma falha ao gravar o histórico e verifico se os saldos voltam aos valores iniciais. O repositório é privado enquanto o projeto está em desenvolvimento.
 
-| Projeto | Entrega | Tecnologias |
-| --- | --- | --- |
-| [Bruna Eduarda Beauty](https://brunaeduardabeauty.com.br/) | Site institucional para estúdio de beleza, com apresentação de procedimentos, avaliações e agendamento pelo WhatsApp. | HTML, SCSS, JavaScript |
-| [Barbearia Brothers](https://barbeariabrotherscodel.com.br/) | Site de apresentação da barbearia, com serviços, localização e encaminhamento para agendamento. | HTML, SCSS, JavaScript |
+## Sites em produção
 
-## Contato
+Também crio sites para profissionais e pequenos negócios em Coromandel (MG) e online. Dois exemplos que você pode visitar:
 
-Estou aberto a oportunidades em desenvolvimento back-end e a projetos de sites. Você pode falar comigo pelo [LinkedIn](https://www.linkedin.com/in/nunesd66) ou por [e-mail](mailto:nunes_daniel@outlook.com.br). Respondo assim que possível.
+- **[Bruna Eduarda Beauty](https://brunaeduardabeauty.com.br/)** — as clientes conhecem os procedimentos, leem avaliações e conversam com a Bruna pelo WhatsApp.
+- **[Barbearia Brothers](https://barbeariabrotherscodel.com.br/)** — quem chega pelo Instagram encontra os serviços, a localização e o acesso à agenda da barbearia.
+
+Estou aberto a oportunidades em **desenvolvimento back-end**. Para conversar sobre um site para o seu negócio, acesse minha [página de criação de sites](https://nunesd66.github.io/linktree/sites/).
